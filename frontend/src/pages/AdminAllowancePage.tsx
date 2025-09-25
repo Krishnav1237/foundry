@@ -4,10 +4,10 @@ import { Transaction } from '@mysten/sui/transactions'
 import './AdminAllowancePage.css'
 
 const DEFAULTS = {
-  PACKAGE_ID: '0xf1515229ad3def1c4e2347b1303d8534e042ffc80f0909ede102461b14698338',
-  REGISTRY_ID: '0xf389c8028732a65149f047cebf32d9b6261e031e212bf86fc4d7410f7f73d9d9',
-  EVENT_REGISTRY_ID: '',
-  ADMIN_CAP_ID: '0x9dad18fcc5c0b75daa57551f554a753b3cdcc676681483a6469701aec86e8385',
+  PACKAGE_ID: '0x73d47a9a86beed8f2dc0b7ca099b10de9ab3e34cd803de8d7a597392fc66f141',
+  REGISTRY_ID: '0xda11aa8f938097178110ea28c370ded74e9725962afd12dbfcab504c5127f145',
+  EVENT_REGISTRY_ID: '0x0e1c9198036cbaec7e1c6a6a57e675ac05d4da77772dc79558966f0c3233e3f5',
+  ADMIN_CAP_ID: '0x0a352bfd78a03bce923b46baabbbba74046262b2113f083cd5369b57de5b7890',
 }
 
 export default function AdminAllowancePage() {

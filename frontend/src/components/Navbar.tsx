@@ -21,7 +21,7 @@ const Navbar = () => {
         <div className="navbar-brand">
           <Link to="/" className="brand-link">
             <span className="brand-icon">🎫</span>
-            <span className="brand-text">EventChain</span>
+            <span className="brand-text">valid8</span>
           </Link>
         </div>
 

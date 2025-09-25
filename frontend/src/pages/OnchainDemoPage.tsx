@@ -94,38 +94,38 @@ export default function OnchainDemoPage() {
   }
 
   return (
-    <div style={{ padding: 24 }}>
-      <h2>On-chain Demo: ReputationNFT</h2>
-      <p style={{ opacity: 0.7 }}>Connect your wallet from the top-right, paste your IDs, then Mint and Upgrade.</p>
+      <div style={{ padding: 24 }}>
+        <h2>On-chain Demo: ReputationNFT</h2>
+        <p style={{ opacity: 0.7 }}>Connect your wallet from the top-right, paste your IDs, then Mint and Upgrade.</p>
 
-      <div style={{ display: 'grid', gap: 8, maxWidth: 840, marginTop: 16 }}>
-        <label>PACKAGE_ID
-          <input value={packageId} onChange={(e) => setPackageId(e.target.value)} style={{ width: '100%' }} />
-        </label>
-        <label>REGISTRY_ID (shared)
-          <input value={registryId} onChange={(e) => setRegistryId(e.target.value)} style={{ width: '100%' }} />
-        </label>
-        <label>ADMIN_CAP_ID
-          <input value={adminCapId} onChange={(e) => setAdminCapId(e.target.value)} style={{ width: '100%' }} />
-        </label>
-        <label>NFT_ID
-          <input value={nftId} onChange={(e) => setNftId(e.target.value)} style={{ width: '100%' }} />
-        </label>
-      </div>
+        <div style={{ display: 'grid', gap: 8, maxWidth: 840, marginTop: 16 }}>
+          <label>PACKAGE_ID
+            <input value={packageId} onChange={(e) => setPackageId(e.target.value)} style={{ width: '100%' }} />
+          </label>
+          <label>REGISTRY_ID (shared)
+            <input value={registryId} onChange={(e) => setRegistryId(e.target.value)} style={{ width: '100%' }} />
+          </label>
+          <label>ADMIN_CAP_ID
+            <input value={adminCapId} onChange={(e) => setAdminCapId(e.target.value)} style={{ width: '100%' }} />
+          </label>
+          <label>NFT_ID
+            <input value={nftId} onChange={(e) => setNftId(e.target.value)} style={{ width: '100%' }} />
+          </label>
+        </div>
 
-      <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 12 }}>
-        <button onClick={onMint} disabled={!connected}>Mint</button>
-        <button onClick={onFindMyNft} disabled={!connected}>Find My NFT</button>
-        <button onClick={() => fetchLevel(nftId)} disabled={!connected || !nftId}>Refresh Level</button>
-        <button onClick={onUpgrade} disabled={!connected || !nftId}>Upgrade</button>
-      </div>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 12 }}>
+          <button onClick={onMint} disabled={!connected}>Mint</button>
+          <button onClick={onFindMyNft} disabled={!connected}>Find My NFT</button>
+          <button onClick={() => fetchLevel(nftId)} disabled={!connected || !nftId}>Refresh Level</button>
+          <button onClick={onUpgrade} disabled={!connected || !nftId}>Upgrade</button>
+        </div>
 
-      <div style={{ marginTop: 12 }}>
-        <strong>Status:</strong> {status}
+        <div style={{ marginTop: 12 }}>
+          <strong>Status:</strong> {status}
+        </div>
+        <div style={{ marginTop: 8 }}>
+          <strong>Level:</strong> {level ?? 'N/A'}
+        </div>
       </div>
-      <div style={{ marginTop: 8 }}>
-        <strong>Level:</strong> {level ?? 'N/A'}
-      </div>
-    </div>
   )
 }
